@@ -1,0 +1,97 @@
+@import "navbar.css";
+@import "home.css";
+@import "about.css";
+@import "projects.css";
+@import "contact.css";
+
+:root {
+  --system-font-family: -apple-system, BlinkMacSystemFont,
+    'Segoe UI', 'Roboto', sans-serif;
+  --mono-font-family: 'Courier New', Courier, monospace;
+}
+
+:root {
+  --background-color1: rgb(255, 255, 255);
+  --background-color1-third-quater-transparent: rgba(255, 255, 255, 0.75);
+  --background-color2: rgb(245, 245, 245);
+  --background-color3: rgb(235, 235, 235);
+
+  --foreground-color1: rgb(20, 20, 20);
+  --foreground-color2: rgb(50, 50, 50);
+
+  --grey1: rgb(80, 80, 80);
+  --grey1-semitransparent: rgba(80, 80, 80, 0.5);
+  --grey2: rgb(200, 200, 200);
+  --grey2-semitransparent: rgba(200, 200, 200, 0.5);
+
+  --color1: #7dc59b;
+  --color2: #a7c57d;
+  --color3: #dfab8f;
+  --color4: #c5bf7d;
+}
+
+:root {
+  font-size: 16px;
+}
+
+@media screen and (max-width: 800px) {
+  :root {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  :root {
+    font-size: 12px;
+  }
+}
+
+html {
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--system-font-family);
+  color: var(--foreground-color1);
+  background-color: var(--background-color1);
+}
+
+main>div {
+  padding: 6rem 1rem 0;
+}
+
+button:active {
+  scale: 0.95;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+h4 {
+  font-size: 1rem;
+}
+
+h5 {
+  font-size: 0.875rem;
+}
+
+h6 {
+  font-size: 0.75rem;
+}
+
+:where(h1, h2, h3, h4, h5, h6) {
+  color: var(--foreground-color2);
+  text-transform: capitalize;
+  margin: 0;
+}
